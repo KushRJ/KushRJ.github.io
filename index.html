@@ -181,7 +181,7 @@
 
   <section id="apps">
     <h2>Live applications</h2>
-    <p class="sub">Six production-style applications you can use right now — no sign-up, no API keys.
+    <p class="sub">Eleven production-style applications you can use right now — no sign-up, no API keys.
     Each runs entirely in your browser, so your data never leaves your device. Built as honest,
     zero-cost demonstrations of the systems I ship in production, with the upgrade path to hosted
     LLMs documented in each repository.</p>
@@ -239,6 +239,51 @@
         scoring, before/after config comparison, and exportable eval reports.</p>
         <div class="tags"><span class="tag">LLM evaluation</span><span class="tag">Groundedness</span><span class="tag">Refusal accuracy</span><span class="tag">Regression testing</span><span class="tag">22 tests</span></div>
         <p style="margin-top:14px"><a href="https://kushrj.github.io/evaldesk/">Live demo →</a> · <a href="https://github.com/KushRJ/evaldesk">Code</a></p>
+      </div>
+      <div class="card">
+        <h3>InventoryIQ</h3>
+        <p><strong>Problem:</strong> stock-outs and dead stock quietly eat retail margins.</p>
+        <p>Demand forecasting per SKU with safety stock, reorder points, days-of-cover and ABC
+        classification, turning a sales CSV into an editable purchase-order plan. On the sample
+        data it flags 5 of 12 SKUs at or below reorder point.</p>
+        <div class="tags"><span class="tag">Forecasting</span><span class="tag">Safety stock</span><span class="tag">ABC analysis</span><span class="tag">CSV</span><span class="tag">31 tests</span></div>
+        <p style="margin-top:14px"><a href="https://kushrj.github.io/inventoryiq/">Live demo →</a> · <a href="https://github.com/KushRJ/inventoryiq">Code</a></p>
+      </div>
+      <div class="card">
+        <h3>Meeting-to-Action</h3>
+        <p><strong>Problem:</strong> meetings end, but decisions and actions scatter into chat threads.</p>
+        <p>Paste a transcript and get decisions, owned action items with resolved due dates
+        (“by Friday” included), open questions and blockers — each with confidence and its source
+        line, exportable as minutes, CSV or a follow-up email.</p>
+        <div class="tags"><span class="tag">NLP extraction</span><span class="tag">Date parsing</span><span class="tag">Productivity</span><span class="tag">26 tests</span></div>
+        <p style="margin-top:14px"><a href="https://kushrj.github.io/meeting-to-action/">Live demo →</a> · <a href="https://github.com/KushRJ/meeting-to-action">Code</a></p>
+      </div>
+      <div class="card">
+        <h3>SegmentLab</h3>
+        <p><strong>Problem:</strong> teams treat every customer the same because segmentation feels like a big project.</p>
+        <p>RFM scoring plus k-means clustering implemented from scratch — seeded, configurable,
+        inspectable — with named segments, churn-risk flags and campaign exports. In the sample,
+        Champions are 12% of customers but 42% of revenue.</p>
+        <div class="tags"><span class="tag">RFM</span><span class="tag">K-means</span><span class="tag">Churn risk</span><span class="tag">27 tests</span></div>
+        <p style="margin-top:14px"><a href="https://kushrj.github.io/segmentlab/">Live demo →</a> · <a href="https://github.com/KushRJ/segmentlab">Code</a></p>
+      </div>
+      <div class="card">
+        <h3>ChunkLab</h3>
+        <p><strong>Problem:</strong> most RAG failures start before retrieval — in how documents are chunked.</p>
+        <p>Visualise four chunking strategies with overlap highlighting, run BM25 retrieval tests,
+        and compare two configurations on labelled questions. Balanced chunks beat tiny chunks on
+        hit-rate (100% vs 83%) with a third of the chunks.</p>
+        <div class="tags"><span class="tag">RAG</span><span class="tag">Chunking</span><span class="tag">BM25</span><span class="tag">Visualisation</span><span class="tag">35 tests</span></div>
+        <p style="margin-top:14px"><a href="https://kushrj.github.io/chunklab/">Live demo →</a> · <a href="https://github.com/KushRJ/chunklab">Code</a></p>
+      </div>
+      <div class="card">
+        <h3>ClauseCheck</h3>
+        <p><strong>Problem:</strong> first-pass contract review is slow, and missing clauses hide in plain sight.</p>
+        <p>Extracts 13 clause types — term, renewal, termination, liability cap, indemnity,
+        governing law — with a missing/unusual checklist, plain-English explanations and a
+        transparent risk score. Sample SaaS terms score 96/100 risk; the clean MSA scores 0.</p>
+        <div class="tags"><span class="tag">Clause extraction</span><span class="tag">Risk scoring</span><span class="tag">Legal ops</span><span class="tag">31 tests</span></div>
+        <p style="margin-top:14px"><a href="https://kushrj.github.io/clausecheck/">Live demo →</a> · <a href="https://github.com/KushRJ/clausecheck">Code</a></p>
       </div>
     </div>
   </section>
