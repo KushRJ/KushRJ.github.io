@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kush Jain — Data Scientist, Production GenAI</title>
+<meta name="description" content="Kush Jain builds production LLM/RAG systems: document chatbots, ticket triage automation and reporting pipelines. 60% faster turnaround, 400+ man-hours saved monthly.">
+<style>
+  :root{
+    --bg:#0b0f17; --panel:#121a2a; --panel2:#0f1626; --text:#eef2f9; --muted:#a7b3c7;
+    --accent:#5b9dff; --accent2:#38d9a9; --border:#22304d; --radius:16px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+       background:radial-gradient(1000px 500px at 80% -10%,#17325e 0,transparent 60%),var(--bg);color:var(--text)}
+  a{color:var(--accent);text-decoration:none}
+  a:hover{text-decoration:underline}
+  .wrap{max-width:1020px;margin:0 auto;padding:0 20px}
+  nav{display:flex;justify-content:space-between;align-items:center;padding:22px 0;flex-wrap:wrap;gap:12px}
+  .logo{font-weight:700;font-size:19px;color:var(--text)}
+  .logo span{color:var(--accent)}
+  .navlinks{display:flex;gap:20px;font-size:15px}
+  .navlinks a{color:var(--muted)}
+  header{padding:56px 0 30px}
+  .eyebrow{color:var(--accent2);font-weight:600;letter-spacing:.08em;text-transform:uppercase;font-size:13px}
+  h1{font-size:clamp(36px,6vw,58px);line-height:1.08;margin:14px 0}
+  h1 .grad{background:linear-gradient(90deg,var(--accent),var(--accent2));-webkit-background-clip:text;background-clip:text;color:transparent}
+  .lede{font-size:19px;line-height:1.65;color:var(--muted);max-width:760px}
+  .cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
+  .btn{display:inline-block;padding:12px 22px;border-radius:999px;font-weight:600;font-size:15px}
+  .btn.primary{background:var(--accent);color:#fff}
+  .btn.ghost{border:1px solid var(--border);color:var(--text)}
+  .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px;margin:44px 0 10px}
+  .stat{background:var(--panel);border:1px solid var(--border);border-radius:var(--radius);padding:20px}
+  .stat b{display:block;font-size:30px;margin-bottom:6px}
+  .stat span{color:var(--muted);line-height:1.5;font-size:14.5px}
+  section{padding:52px 0 6px}
+  h2{font-size:30px;margin:0 0 8px}
+  .sub{color:var(--muted);line-height:1.65;max-width:760px;margin:0 0 26px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:16px}
+  .card{background:var(--panel);border:1px solid var(--border);border-radius:var(--radius);padding:24px}
+  .card h3{margin:0 0 10px;font-size:19px}
+  .card p{color:var(--muted);line-height:1.65;margin:0 0 14px}
+  .metric{color:var(--accent2);font-weight:700}
+  .tags{display:flex;flex-wrap:wrap;gap:8px}
+  .tag{font-size:13px;color:var(--muted);border:1px solid var(--border);border-radius:999px;padding:5px 11px}
+  .timeline{border-left:2px solid var(--border);margin-left:6px;padding-left:26px}
+  .role{position:relative;padding-bottom:34px}
+  .role::before{content:"";position:absolute;left:-33px;top:6px;width:12px;height:12px;border-radius:50%;background:var(--accent)}
+  .role h3{margin:0;font-size:20px}
+  .role .where{color:var(--accent);font-weight:600;margin:4px 0 2px}
+  .role .when{color:var(--muted);font-size:14px;margin-bottom:10px}
+  .role ul{color:var(--muted);line-height:1.7;margin:0;padding-left:18px}
+  .price{font-size:26px;font-weight:800;margin:6px 0}
+  .price small{font-size:14px;color:var(--muted);font-weight:500}
+  footer{border-top:1px solid var(--border);margin-top:64px;padding:34px 0 46px;color:var(--muted);line-height:1.7}
+  @media (max-width:640px){header{padding-top:34px}.navlinks{gap:14px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <nav>
+    <a class="logo" href="#">Kush Jain<span>.</span></a>
+    <div class="navlinks">
+      <a href="#work">Work</a><a href="#apps">Live apps</a><a href="#experience">Experience</a>
+      <a href="#services">Services</a><a href="#contact">Contact</a>
+    </div>
+  </nav>
+
+  <header>
+    <div class="eyebrow">Data Scientist · Production GenAI</div>
+    <h1>I build LLM systems that<br><span class="grad">remove manual work.</span></h1>
+    <p class="lede">Five-plus years shipping production GenAI and NLP at enterprise scale — RAG chatbots over
+    internal documents, ticket and document triage automation, and reporting pipelines. Based in Mumbai,
+    working with teams remotely.</p>
+    <div class="cta">
+      <a class="btn primary" href="#contact">Work with me</a>
+      <a class="btn ghost" href="https://github.com/KushRJ">GitHub</a>
+      <a class="btn ghost" href="https://www.linkedin.com/in/kush-jain-43772a165/">LinkedIn</a>
+    </div>
+
+    <div class="stats">
+      <div class="stat"><b>60%</b><span>faster document-processing turnaround from LLM triage automation</span></div>
+      <div class="stat"><b>400+</b><span>man-hours saved every month in an enterprise operations team</span></div>
+      <div class="stat"><b>400%</b><span>faster document retrieval with a RAG SOP Q&amp;A system</span></div>
+      <div class="stat"><b>+15%</b><span>conversion lift from a consumer-facing e-commerce LLM chatbot</span></div>
+    </div>
+  </header>
+
+  <section id="work">
+    <h2>Selected work</h2>
+    <p class="sub">Production systems, described without client-confidential detail. Metrics are from my résumé.</p>
+    <div class="grid">
+      <div class="card">
+        <h3>LLM Triage Automation</h3>
+        <p>LLM and prompt-engineering workflows automating manual appeals-and-grievances triage, including
+        member/authorisation ID extraction. <span class="metric">60% faster turnaround · 400+ man-hours saved monthly.</span></p>
+        <div class="tags"><span class="tag">LLMs</span><span class="tag">Prompt engineering</span><span class="tag">Python</span><span class="tag">Azure AI</span></div>
+      </div>
+      <div class="card">
+        <h3>RAG Document Q&amp;A Chatbot</h3>
+        <p>Advanced chatbot features across two business lines: n-gram PDF highlighting, UI navigation and
+        Excel parsing for SOP question-answering. <span class="metric">400% faster retrieval · contributed to $3M in cost savings.</span></p>
+        <div class="tags"><span class="tag">RAG</span><span class="tag">LangChain</span><span class="tag">PDF/Excel parsing</span><span class="tag">REST APIs</span></div>
+      </div>
+      <div class="card">
+        <h3>E-Commerce LLM Chatbot</h3>
+        <p>Consumer-facing conversational AI automating the complete product-ordering journey.
+        <span class="metric">+15% conversion rate.</span></p>
+        <div class="tags"><span class="tag">Conversational AI</span><span class="tag">NLP</span><span class="tag">Flask</span></div>
+      </div>
+      <div class="card">
+        <h3>Search &amp; NLP Pipelines</h3>
+        <p>Production NLP for Indic transliteration and domain prediction, plus fine-tuned open-source LLMs
+        for enterprise text-to-image and named-entity recognition.
+        <span class="metric">92% accuracy · +22% regional search success.</span></p>
+        <div class="tags"><span class="tag">NLP</span><span class="tag">Fine-tuning</span><span class="tag">PyTorch</span><span class="tag">TensorFlow</span></div>
+      </div>
+      <div class="card">
+        <h3>Reporting Automation</h3>
+        <p>Fully automated CI/CD pipeline and Python cron jobs for business dashboards, giving leadership
+        real-time operational visibility. <span class="metric">100% of daily manual reporting eliminated.</span></p>
+        <div class="tags"><span class="tag">CI/CD</span><span class="tag">Grafana</span><span class="tag">Docker</span><span class="tag">SQL</span></div>
+      </div>
+      <div class="card">
+        <h3>OpsCopilot Demo</h3>
+        <p>A public demo of the pattern above: a RAG chatbot plus ticket triage over fictional logistics
+        SOPs and a rate card. Answers cite their sources, prices are looked up exactly, and unsupported
+        questions are declined instead of hallucinated.</p>
+        <div class="tags"><span class="tag">RAG</span><span class="tag">Ticket triage</span><span class="tag">Python</span><span class="tag">Demo</span></div>
+        <p style="margin-top:14px"><a href="https://kushrj.github.io/opscopilot-rag/">Live demo →</a> · <a href="https://github.com/KushRJ/opscopilot-rag">Code</a></p>
+      </div>
+    </div>
+  </section>
+
+  <section id="experience">
+    <h2>Experience</h2>
+    <p class="sub">BITS Pilani Goa, B.E. Electrical &amp; Electronics Engineering (2021).</p>
+    <div class="timeline">
+      <div class="role">
+        <h3>Data Scientist</h3>
+        <div class="where">Fractal Analytics — US healthcare client</div>
+        <div class="when">Sept 2024 – Present · Mumbai</div>
+        <ul>
+          <li>LLM claims-triage automation: 60% faster turnaround, 400+ man-hours saved monthly.</li>
+          <li>Chatbot and SOP Q&amp;A expansion across two business lines: 400% faster document retrieval.</li>
+          <li>Grafana analytics CI/CD automation eliminating daily manual reporting.</li>
+          <li>Owned an integration architecture for LLM pipelines projected to support 400+ daily users.</li>
+        </ul>
+      </div>
+      <div class="role">
+        <h3>Data Scientist</h3>
+        <div class="where">Jio AI/ML Centre of Excellence</div>
+        <div class="when">Jul 2021 – Sept 2024 · Mumbai</div>
+        <ul>
+          <li>E-commerce LLM chatbot automating the ordering journey: +15% conversion.</li>
+          <li>Search and NLP pipelines: 92% accuracy, +22% regional search success.</li>
+          <li>Fine-tuned open-source LLMs for enterprise text-to-image and NER.</li>
+          <li>Multilingual hate-speech classification with semantic text embeddings.</li>
+        </ul>
+      </div>
+      <div class="role">
+        <h3>Data Science &amp; AI Internships</h3>
+        <div class="where">Crayon Data · Couture.ai · Jio AI Centre of Excellence · AI Institute, University of South Carolina</div>
+        <div class="when">2020 – 2021</div>
+        <ul>
+          <li>NLP for fashion catalogue metadata, search-pipeline optimisation and knowledge-graph APIs.</li>
+          <li>Multimodal toxic-tweet classification research using NLP, knowledge graphs and image processing.</li>
+        </ul>
+      </div>
+    </div>
+    <div class="tags">
+      <span class="tag">Python</span><span class="tag">Flask</span><span class="tag">SQL</span>
+      <span class="tag">Azure AI Services</span><span class="tag">LLMs</span><span class="tag">RAG</span>
+      <span class="tag">LangChain</span><span class="tag">Prompt engineering</span><span class="tag">NLP</span>
+      <span class="tag">TensorFlow</span><span class="tag">PyTorch</span><span class="tag">Scikit-Learn</span>
+      <span class="tag">Docker</span><span class="tag">REST APIs</span><span class="tag">Grafana</span><span class="tag">CI/CD</span>
+    </div>
+  </section>
+
+  <section id="apps">
+    <h2>Live applications</h2>
+    <p class="sub">Three production-style applications you can use right now — no sign-up, no API keys.
+    Each runs entirely in your browser, so your data never leaves your device. Built as honest,
+    zero-cost demonstrations of the systems I ship in production, with the upgrade path to hosted
+    LLMs documented in each repository.</p>
+    <div class="grid">
+      <div class="card">
+        <h3>OpsCopilot RAG</h3>
+        <p><strong>Problem:</strong> staff waste time hunting through SOPs and rate cards for answers.</p>
+        <p>Document Q&amp;A over logistics SOPs with cited source chunks, confidence scores, refusal
+        when a question isn’t covered, exact rate-card pricing, bring-your-own documents, and a built-in
+        evaluation panel (11/11 retrieval hits).</p>
+        <div class="tags"><span class="tag">RAG</span><span class="tag">BM25 retrieval</span><span class="tag">Citations</span><span class="tag">JavaScript</span><span class="tag">16 tests</span></div>
+        <p style="margin-top:14px"><a href="https://kushrj.github.io/opscopilot-rag/">Live demo →</a> · <a href="https://github.com/KushRJ/opscopilot-rag">Code</a></p>
+      </div>
+      <div class="card">
+        <h3>TriageFlow AI</h3>
+        <p><strong>Problem:</strong> support teams manually read, categorise and route every incoming ticket.</p>
+        <p>Classifies category, priority and sentiment, extracts order IDs and amounts, masks emails and
+        phone numbers, routes to queues with SLAs, and dashboards the batch. 100% category accuracy on
+        the bundled labelled sample set.</p>
+        <div class="tags"><span class="tag">NLP classification</span><span class="tag">Entity extraction</span><span class="tag">PII masking</span><span class="tag">CSV batch</span><span class="tag">17 tests</span></div>
+        <p style="margin-top:14px"><a href="https://kushrj.github.io/triageflow-ai/">Live demo →</a> · <a href="https://github.com/KushRJ/triageflow-ai">Code</a></p>
+      </div>
+      <div class="card">
+        <h3>InsightBoard</h3>
+        <p><strong>Problem:</strong> daily operational reporting eats analyst hours and hides anomalies.</p>
+        <p>Drop in a CSV for instant data profiling, KPI cards, time-series forecast with moving average,
+        z-score anomaly detection, segment breakdowns, auto-written insights and a downloadable
+        Markdown report.</p>
+        <div class="tags"><span class="tag">Analytics automation</span><span class="tag">Forecasting</span><span class="tag">Anomaly detection</span><span class="tag">Data profiling</span><span class="tag">24 tests</span></div>
+        <p style="margin-top:14px"><a href="https://kushrj.github.io/insightboard/">Live demo →</a> · <a href="https://github.com/KushRJ/insightboard">Code</a></p>
+      </div>
+    </div>
+  </section>
+
+  <section id="services">
+    <h2>Services</h2>
+    <p class="sub">Fixed-scope AI automation pilots for operations-heavy teams. Written scope before any
+    build starts; 50% upfront, 50% on delivery.</p>
+    <div class="grid">
+      <div class="card">
+        <h3>AI Automation Audit</h3>
+        <div class="price">$500 <small>· 2–3 days</small></div>
+        <p>One manual workflow mapped, hours-saved estimate, and a concrete build plan. Fee credited towards a pilot.</p>
+      </div>
+      <div class="card">
+        <h3>RAG / Document Q&amp;A Pilot</h3>
+        <div class="price">$1,500–$3,000 <small>· 1–2 weeks</small></div>
+        <p>Private chatbot over your SOPs, PDFs, policies and spreadsheets, with the exact source shown for every answer.</p>
+      </div>
+      <div class="card">
+        <h3>Triage / Extraction Pilot</h3>
+        <div class="price">$1,500–$3,000 <small>· 1–2 weeks</small></div>
+        <p>Pipeline that classifies incoming tickets or documents and extracts the fields that matter into your existing system.</p>
+      </div>
+    </div>
+  </section>
+
+  <footer id="contact">
+    <h2 style="color:var(--text)">Let’s talk</h2>
+    <p>Tell me the workflow your team repeats most, and I’ll tell you honestly whether automation would pay for itself.</p>
+    <p>
+      <a href="mailto:kushrjain@gmail.com">kushrjain@gmail.com</a> ·
+      <a href="https://www.linkedin.com/in/kush-jain-43772a165/">LinkedIn</a> ·
+      <a href="https://github.com/KushRJ">GitHub</a>
+    </p>
+    <p>© 2026 Kush Jain · Mumbai, India · Working remotely worldwide</p>
+  </footer>
+</div>
+</body>
+</html>
