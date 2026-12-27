@@ -181,7 +181,7 @@
 
   <section id="apps">
     <h2>Live applications</h2>
-    <p class="sub">Three production-style applications you can use right now — no sign-up, no API keys.
+    <p class="sub">Six production-style applications you can use right now — no sign-up, no API keys.
     Each runs entirely in your browser, so your data never leaves your device. Built as honest,
     zero-cost demonstrations of the systems I ship in production, with the upgrade path to hosted
     LLMs documented in each repository.</p>
@@ -212,6 +212,33 @@
         Markdown report.</p>
         <div class="tags"><span class="tag">Analytics automation</span><span class="tag">Forecasting</span><span class="tag">Anomaly detection</span><span class="tag">Data profiling</span><span class="tag">24 tests</span></div>
         <p style="margin-top:14px"><a href="https://kushrj.github.io/insightboard/">Live demo →</a> · <a href="https://github.com/KushRJ/insightboard">Code</a></p>
+      </div>
+      <div class="card">
+        <h3>DocExtract Studio</h3>
+        <p><strong>Problem:</strong> invoice and purchase-order data still gets typed in by hand, errors included.</p>
+        <p>Extracts vendor, GSTIN, line items, tax and totals from document text with per-field
+        confidence and source snippets, then validates the maths — tax, reconciliation, duplicates,
+        due dates — and queues anything doubtful for human review.</p>
+        <div class="tags"><span class="tag">Document extraction</span><span class="tag">Validation rules</span><span class="tag">Human-in-the-loop</span><span class="tag">GST</span><span class="tag">26 tests</span></div>
+        <p style="margin-top:14px"><a href="https://kushrj.github.io/docextract-studio/">Live demo →</a> · <a href="https://github.com/KushRJ/docextract-studio">Code</a></p>
+      </div>
+      <div class="card">
+        <h3>BharatSearch</h3>
+        <p><strong>Problem:</strong> Indian customers search in Hindi, Hinglish and typos — most search boxes only understand clean English.</p>
+        <p>Multilingual catalogue and FAQ search with transliteration normalisation, a Hinglish synonym
+        dictionary, fuzzy matching and price-intent parsing (“2000 ke neeche”), ranked with
+        “why this matched” explanations and a labelled evaluation panel.</p>
+        <div class="tags"><span class="tag">Indic NLP</span><span class="tag">Transliteration</span><span class="tag">Fuzzy search</span><span class="tag">Relevance evaluation</span><span class="tag">28 tests</span></div>
+        <p style="margin-top:14px"><a href="https://kushrj.github.io/bharatsearch/">Live demo →</a> · <a href="https://github.com/KushRJ/bharatsearch">Code</a></p>
+      </div>
+      <div class="card">
+        <h3>EvalDesk</h3>
+        <p><strong>Problem:</strong> a chatbot demo proves nothing — teams need to know when it is wrong.</p>
+        <p>An evaluation harness for document Q&amp;A: configurable chunking, top-k and refusal
+        thresholds, 24 labelled questions including adversarial ones, groundedness and citation
+        scoring, before/after config comparison, and exportable eval reports.</p>
+        <div class="tags"><span class="tag">LLM evaluation</span><span class="tag">Groundedness</span><span class="tag">Refusal accuracy</span><span class="tag">Regression testing</span><span class="tag">22 tests</span></div>
+        <p style="margin-top:14px"><a href="https://kushrj.github.io/evaldesk/">Live demo →</a> · <a href="https://github.com/KushRJ/evaldesk">Code</a></p>
       </div>
     </div>
   </section>
